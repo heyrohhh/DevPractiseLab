@@ -1,0 +1,8 @@
+{
+  "name": "opslab-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "node --watch src/worker.js", "start": "node src/worker.js"},
+  "dependencies": {"amqplib": "^0.10.5", "dotenv": "^16.4.7", "pg": "^8.13.1"}
+}

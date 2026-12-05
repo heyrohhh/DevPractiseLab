@@ -1,0 +1,14 @@
+{
+  "name": "ops-lab",
+  "version": "1.0.0",
+  "description": "A small order-management application deliberately built from source for infrastructure and failure-injection practice. It is **not** a prebuilt demo stack. The first milestone runs directly on a Linux VM without Docker or Kubernetes.",
+  "main": "server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}

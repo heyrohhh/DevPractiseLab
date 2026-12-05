@@ -1,0 +1,8 @@
+{
+  "name": "opslab-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "node --watch src/server.js", "start": "node src/server.js", "db:migrate": "node src/migrate.js"},
+  "dependencies": {"amqplib": "^0.10.5", "cors": "^2.8.5", "dotenv": "^16.4.7", "express": "^4.21.2", "pg": "^8.13.1", "redis": "^4.7.0"}
+}
